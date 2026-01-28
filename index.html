@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>Mypixel Studios</title>
+
+  <link rel="stylesheet" href="style.css?v=2.1" />
+  <link rel="shortcut icon" href="https://www.mypixelstudios.com/favicon.svg" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { background: "#070707" },
+        fontFamily: { sans: ["Inter", "sans-serif"] },
+      },
+    },
+  };
+</script>
+</head>
+
+<body class="antialiased selection:bg-purple-500/30 overflow-x-hidden bg-background">
+  <nav class="fixed top-0 w-full z-50 backdrop-blur-md border-b border-white/5 bg-black/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      <div class="text-lg sm:text-xl md:text-2xl font-bold tracking-tighter text-white shrink-0">
+        MYPIXEL STUDIOS<span class="text-purple-500">.</span>
+      </div>
+
+      <div class="hidden md:flex gap-4 lg:gap-8 text-sm font-medium text-slate-400">
+        <a href="#hero" class="nav-link hover:text-white transition-colors">Home</a>
+        <a href="#games" class="nav-link hover:text-white transition-colors">Latest</a>
+        <a href="#mission" class="nav-link hover:text-white transition-colors">Mission</a>
+        <a href="#portfolio" class="nav-link hover:text-white transition-colors">Portfolio</a>
+        <a href="#tech" class="nav-link hover:text-white transition-colors">Tech</a>
+      </div>
+
+      <button id="link" class="hidden sm:block px-4 py-2 lg:px-6 rounded-full border border-white/10 bg-white/5 text-slate-200 font-semibold text-sm lg:text-base
+               hover:bg-purple-500/10 hover:border-purple-500/50 hover:text-purple-300 transition-all duration-300 shrink-0">
+        Store Page
+      </button>
+
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-white">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-black/95 backdrop-blur-md border-t border-white/5">
+      <div class="px-4 py-4 space-y-3">
+        <a href="#hero" class="block py-2 text-slate-300 hover:text-white transition-colors">Home</a>
+        <a href="#games" class="block py-2 text-slate-300 hover:text-white transition-colors">Latest</a>
+        <a href="#mission" class="block py-2 text-slate-300 hover:text-white transition-colors">Mission</a>
+        <a href="#portfolio" class="block py-2 text-slate-300 hover:text-white transition-colors">Portfolio</a>
+        <a href="#tech" class="block py-2 text-slate-300 hover:text-white transition-colors">Tech</a>
+        <button id="link" class="w-full mt-4 px-4 py-3 rounded-full border border-white/10 bg-white/5 text-slate-200 font-semibold text-sm
+                       hover:bg-purple-500/10 hover:border-purple-500/50 hover:text-purple-300 transition-all duration-300">
+          Store Page
+        </button>
+      </div>
+    </div>
+  </nav>
+ 
+  <main class="relative z-10">
+    <!-- HERO -->
+    <section id="hero" class="section-elevated relative min-h-screen flex flex-col items-center justify-center pt-32 sm:pt-40 md:pt-60 lg:pt-80 px-4 sm:px-6 overflow-hidden snap-center">
+      <div class="relative z-10 max-w-7xl mx-auto text-center">
+        <div class="reveal-on-scroll inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-6 sm:mb-8">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
+          </span>
+          <span class="text-[10px] font-bold tracking-[0.2em] text-slate-300 uppercase">Indie Game Studio</span>
+        </div>
+
+        <h1 class="reveal-on-scroll text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter text-white mb-6 sm:mb-8 leading-[0.9]">
+          CRAFTING<br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-b from-white via-white/80 to-purple-500/50">
+            WORLDS
+          </span>
+        </h1>
+
+        <p class="reveal-on-scroll delay-100 text-base sm:text-lg md:text-2xl text-slate-400 max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed font-light px-4">
+          4 developers pushing the boundaries of <span class="text-white font-medium italic">Unreal Engine 5</span>. We create immersive horror stories that live beyond the screen.
+        </p>
+
+        <div class="reveal-on-scroll delay-200 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 px-4">
+          <a href="#games" class="group relative px-8 sm:px-10 py-4 sm:py-5 bg-white text-black font-bold rounded-full overflow-hidden transition-all hover:scale-105 active:scale-95 w-full sm:w-auto text-center">
+            <span class="relative z-10">View Latest Project</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-30 animate-bounce hidden sm:flex">
+        <div class="w-[1px] h-16 bg-gradient-to-b from-white to-transparent"></div>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" class="relative min-h-screen flex items-center justify-center py-12 sm:py-16 md:py-20 px-4 sm:px-6 snap-center">
+      <div class="max-w-7xl mx-auto w-full">
+        <div class="mb-8 sm:mb-12 reveal-on-scroll">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="h-[1px] w-8 sm:w-12 bg-red-600"></div>
+            <span class="text-red-500 font-bold tracking-[0.3em] uppercase text-[10px] sm:text-xs">Featured Experience</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl md:text-6xl font-black text-white tracking-tighter">LATEST PROJECT</h2>
+        </div>
+
+        <div class="reveal-on-scroll glass-card rounded-2xl sm:rounded-[2rem] overflow-hidden border border-white/5 bg-[#0a0a0a] shadow-2xl relative group">
+          <div class="flex flex-col lg:flex-row">
+            <div class="lg:w-[65%] relative aspect-video overflow-hidden bg-black">
+              <div class="video-placeholder relative w-full h-full cursor-pointer group/vid" data-video-id="dQw4w9WgXcQ">
+                <img
+                  src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg"
+                  alt="Game Trailer"
+                  class="w-full h-full object-cover opacity-80 transition-transform duration-1000 group-hover/vid:scale-105"
+                />
+                <div class="absolute inset-0 flex items-center justify-center z-30">
+                  <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-red-600 flex items-center justify-center text-white group-hover/vid:scale-110 transition-all duration-500">
+                    <i data-lucide="play" class="w-6 h-6 sm:w-8 sm:h-8 fill-current ml-1"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="lg:w-[35%] p-6 sm:p-8 md:p-10 flex flex-col justify-center relative bg-[#080808]">
+              <div class="flex flex-wrap gap-2 mb-6 sm:mb-8">
+                <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] font-bold text-slate-300 tracking-widest uppercase">UE 5.5</span>
+                <span class="px-3 py-1 bg-red-600/10 border border-red-600/20 rounded-full text-[10px] font-bold text-red-400 tracking-widest uppercase">Horror</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl md:text-5xl font-black text-white mb-4 sm:mb-6 leading-none tracking-tighter">
+                A FREQUENCY<br /><span class="text-red-600">TO FEAR</span>
+              </h3>
+              <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-6 sm:mb-10 font-light">
+                Uncover the dark secrets of Station 12. A 4-player co-op survival horror experience where sound is your only weapon.
+              </p>
+              <a href="game.html" class="group/btn relative inline-flex items-center justify-between px-6 sm:px-8 py-3 sm:py-4 bg-red-600 text-white rounded-xl font-bold transition-all hover:bg-red-700 overflow-hidden">
+                <span class="relative z-10">Mission Briefing</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 sm:w-5 sm:h-5 relative z-10 group-hover/btn:translate-x-1 transition-transform"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION -->
+    <section id="mission" class="relative min-h-screen flex items-center justify-center px-4 sm:px-6 py-12 sm:py-20 snap-center">
+      <div class="max-w-5xl mx-auto text-center relative z-10">
+        <div class="reveal-on-scroll">
+          <h2 class="text-[10px] sm:text-xs font-mono text-slate-500 tracking-[0.3em] sm:tracking-[0.5em] uppercase mb-6 sm:mb-8">The Philosophy</h2>
+          <h3 class="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-black text-white leading-tight tracking-tighter mb-8 sm:mb-12 px-4">
+            WE DON'T JUST MAKE GAMES.<br />
+            WE DESIGN <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-blue-500">NIGHTMARES.</span>
+          </h3>
+          <div class="w-16 sm:w-24 h-1 bg-white/10 mx-auto mb-8 sm:mb-12"></div>
+          <p class="text-base sm:text-xl md:text-2xl text-slate-400 font-light max-w-3xl mx-auto leading-relaxed px-4">
+            Mypixel Studios is an independent collective of four. No publishers. No compromises.
+            Just raw creative passion and the freedom to build worlds that haunt you long after you disconnect.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="relative min-h-screen flex items-center justify-center snap-center overflow-hidden py-12 sm:py-20 px-4 sm:px-6">
+      <div class="max-w-7xl mx-auto w-full">
+        <div class="mb-12 sm:mb-16 reveal-on-scroll">
+          <h2 class="text-3xl sm:text-4xl md:text-6xl font-black text-white tracking-tighter mb-4">THE ARCHIVES</h2>
+          <p class="text-slate-400 text-sm sm:text-base">Other projects and experiments.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
+          <div class="reveal-on-scroll group relative aspect-[3/4] bg-[#0a0a0a] rounded-xl sm:rounded-2xl overflow-hidden border border-white/5 hover:border-purple-500/50 transition-all duration-500">
+            <img src="#" alt="" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 sm:p-8">
+              <span class="text-[10px] sm:text-xs font-mono text-purple-400 uppercase tracking-widest mb-2 block">Prototype</span>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Echoes of Void</h3>
+              <p class="text-slate-400 text-xs sm:text-sm line-clamp-2">Atmospheric exploration game set in a collapsed nebula.</p>
+            </div>
+          </div>
+
+          <div class="reveal-on-scroll delay-100 group relative aspect-[3/4] bg-[#0a0a0a] rounded-xl sm:rounded-2xl overflow-hidden border border-white/5 hover:border-blue-500/50 transition-all duration-500">
+            <img src="#" alt="" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 sm:p-8">
+              <span class="text-[10px] sm:text-xs font-mono text-blue-400 uppercase tracking-widest mb-2 block">Concept</span>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Neon Circuit</h3>
+              <p class="text-slate-400 text-xs sm:text-sm line-clamp-2">Fast-paced cyberpunk racer concept art.</p>
+            </div>
+          </div>
+
+          <div class="reveal-on-scroll delay-200 group relative aspect-[3/4] bg-[#0a0a0a] rounded-xl sm:rounded-2xl overflow-hidden border border-white/5 hover:border-white/50 transition-all duration-500">
+            <img src="#" alt="" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 sm:p-8">
+              <span class="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-widest mb-2 block">Tech Demo</span>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Lumen Test</h3>
+              <p class="text-slate-400 text-xs sm:text-sm line-clamp-2">Real-time global illumination benchmark.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH -->
+    <section id="tech" class="relative min-h-screen flex items-center justify-center snap-center py-12 sm:py-20 px-4 sm:px-6">
+      <div class="max-w-7xl mx-auto w-full relative z-10">
+        <div class="flex flex-col lg:flex-row items-center gap-12 sm:gap-16">
+          <div class="lg:w-1/2 reveal-on-scroll">
+            <h2 class="text-4xl sm:text-5xl md:text-7xl font-black text-white tracking-tighter mb-6 sm:mb-8 leading-none">
+              BUILT ON<br />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">UNREAL 5.5</span>
+            </h2>
+            <p class="text-slate-400 text-base sm:text-lg mb-8 sm:mb-12 max-w-md">
+              Utilizing Nanite and Lumen to achieve photorealistic visuals and immersive audio environments.
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 sm:gap-4">
+              <div class="p-4 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02]">
+                <i data-lucide="zap" class="w-6 h-6 sm:w-8 sm:h-8 text-blue-400 mb-3 sm:mb-4"></i>
+                <h4 class="text-white font-bold text-sm sm:text-base">Nanite</h4>
+                <p class="text-slate-500 text-[10px] sm:text-xs">Virtualized Geometry</p>
+              </div>
+              <div class="p-4 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02]">
+                <i data-lucide="sun" class="w-6 h-6 sm:w-8 sm:h-8 text-cyan-400 mb-3 sm:mb-4"></i>
+                <h4 class="text-white font-bold text-sm sm:text-base">Lumen</h4>
+                <p class="text-slate-500 text-[10px] sm:text-xs">Dynamic Lighting</p>
+              </div>
+              <div class="p-4 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02]">
+                <i data-lucide="waves" class="w-6 h-6 sm:w-8 sm:h-8 text-purple-400 mb-3 sm:mb-4"></i>
+                <h4 class="text-white font-bold text-sm sm:text-base">MetaSounds</h4>
+                <p class="text-slate-500 text-[10px] sm:text-xs">Procedural Audio</p>
+              </div>
+              <div class="p-4 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02]">
+                <i data-lucide="box" class="w-6 h-6 sm:w-8 sm:h-8 text-orange-400 mb-3 sm:mb-4"></i>
+                <h4 class="text-white font-bold text-sm sm:text-base">Blender</h4>
+                <p class="text-slate-500 text-[10px] sm:text-xs">Asset Pipeline</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:w-1/2 reveal-on-scroll delay-200 w-full">
+            <div class="relative rounded-2xl sm:rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl bg-black aspect-square md:aspect-video flex items-center justify-center">
+              <div class="text-center px-4">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 border-2 border-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4 animate-spin-slow">
+                  <i data-lucide="cpu" class="w-6 h-6 sm:w-8 sm:h-8 text-blue-500"></i>
+                </div>
+                <span class="text-slate-500 font-mono text-[10px] sm:text-xs uppercase tracking-widest">System Architecture Visualizer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section id="community" class="section-elevated relative min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 py-12 sm:py-20 snap-center">
+      <div class="max-w-4xl mx-auto text-center reveal-on-scroll">
+        <i data-lucide="radio" class="w-12 h-12 sm:w-16 sm:h-16 text-white/20 mx-auto mb-6 sm:mb-8"></i>
+        <h2 class="text-3xl sm:text-4xl md:text-6xl font-black text-white mb-6 sm:mb-8">JOIN THE SIGNAL</h2>
+        <p class="text-slate-400 text-base sm:text-lg mb-8 sm:mb-12 max-w-xl mx-auto px-4">
+          We are building this world together with our community. Join the Discord to see behind the scenes and talk to the devs.
+        </p>
+
+        <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 sm:gap-6 mb-16 sm:mb-24 px-4">
+          <a href="#" class="px-6 sm:px-8 py-3 sm:py-4 bg-[#5865F2] hover:bg-[#4752c4] text-white rounded-xl font-bold flex items-center justify-center gap-3 transition-transform hover:scale-105">
+            <i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5"></i> Join Discord
+          </a>
+          <a href="#" class="px-6 sm:px-8 py-3 sm:py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white rounded-xl font-bold flex items-center justify-center gap-3 transition-colors">
+            <i data-lucide="twitter" class="w-4 h-4 sm:w-5 sm:h-5"></i> Follow Updates
+          </a>
+        </div>
+
+        <div class="border-t border-white/10 pt-8 sm:pt-12 flex flex-col md:flex-row justify-between items-center gap-4 sm:gap-6 text-slate-600 text-xs sm:text-sm px-4">
+          <p>&copy; 2026 Mypixel Studios. All rights reserved.</p>
+          <div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+            <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            <a href="#" class="hover:text-white transition-colors">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
